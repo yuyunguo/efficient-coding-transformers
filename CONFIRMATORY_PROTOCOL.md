@@ -55,3 +55,7 @@ Code smoke tests, 1 epoch, CNN, seed 42, stimulus draw 99 (outside the confirmat
 - pair held out: 88.8% joint on seen cells, 68.6% on held-out cells (shape A 99.1%, shape B 69.6%, relation 97.8%).
 - all-combinations reference: 87.2% seen, 88.3% on the same kind of held-out cells.
 One epoch says nothing about the 150-epoch outcome. No threshold, arm or setting was changed in response.
+
+## Amendments
+- 2026-12-23, before any K2 run: `models/convnext.py`, omitted by mistake from the `confirmatory-protocol` tag, was added. The runs already
+  used this file. No hypothesis, threshold, arm or setting changed.
