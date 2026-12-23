@@ -1,0 +1,3 @@
+--task compositional --label_mode factored --dataset_seed 100 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch convnext --lr 1e-4 --seed 42 --tag _K1_convnext_pair_lr1e-4 --holdout pair
+--task compositional --label_mode factored --dataset_seed 100 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch convnext --lr 3e-4 --seed 42 --tag _K1_convnext_pair_lr3e-4 --holdout pair
+--task compositional --label_mode factored --dataset_seed 100 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch convnext --lr 1e-3 --seed 42 --tag _K1_convnext_pair_lr1e-3 --holdout pair

@@ -1,0 +1,80 @@
+dataset:
+  name: synthetic_relational
+  type: relational
+  num_classes: 4
+  image_size: 64
+  in_channels: 1
+  train_samples: 30000
+  val_samples: 5000
+  test_samples: 10000
+
+model:
+  architecture: vit
+  patch_size: 8
+  embed_dim: 192
+  depth: 6
+  num_heads: 6
+  num_classes: 4
+
+training:
+  batch_size: 128
+  epochs: 100
+  early_stopping_patience: 20
+  learning_rate: 0.001
+  weight_decay: 0.05
+  optimizer: adamw
+  lr_scheduler: cosine
+  warmup_epochs: 5
+
+representation:
+  extract_layers:
+    - blocks.0
+    - blocks.2
+    - blocks.4
+  sample_size: 1000
+
+analysis:
+  mutual_info: true
+  redundancy: true
+  entropy: true
+  participation_ratio: true
+
+architecture_training:
+  cnn:
+    optimizer: sgd
+    learning_rate: 0.1
+    momentum: 0.9
+    weight_decay: 0.0001
+    lr_scheduler: step
+    step_size: 30
+    gamma: 0.1
+    warmup_epochs: 0
+  resnet:
+    optimizer: sgd
+    learning_rate: 0.1
+    momentum: 0.9
+    weight_decay: 0.0001
+    lr_scheduler: step
+    step_size: 30
+    gamma: 0.1
+    warmup_epochs: 0
+  vit:
+    optimizer: adamw
+    learning_rate: 0.001
+    weight_decay: 0.05
+    lr_scheduler: cosine
+    warmup_epochs: 5
+  swin:
+    optimizer: adamw
+    learning_rate: 0.001
+    weight_decay: 0.05
+    lr_scheduler: cosine
+    warmup_epochs: 5
+
+architecture_model:
+  swin:
+    embed_dim: 48
+    depths: [2, 2, 2]
+    num_heads: [3, 6, 12]
+    window_size: 4
+    patch_size: 4
