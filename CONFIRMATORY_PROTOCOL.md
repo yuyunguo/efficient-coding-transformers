@@ -73,3 +73,11 @@ One epoch says nothing about the 150-epoch outcome. No threshold, arm or setting
   criterion therefore favours high rates until training fails, and repeated extension would mostly search for that limit.
   Limitation: the selected rates are fast on seen combinations. They were not tuned for held-out combinations, and the paper must say so.
   All selections used seen-validation accuracy only. No hypothesis, threshold, arm, seed or stimulus draw changed.
+- 2026-12-30, added sensitivity analysis for F2, before any K2 run was submitted. Its decision rule (99% criterion) does not change.
+  Reason: a re-reading of the main study showed that the reversal on arbitrary labels depends on the criterion. Mean epochs, CNN vs ViT, on
+  lut10 (5 seeds): 90% 6.4 vs 11.6; 95% 11.4 vs 13.2; 97% 17.0 vs 15.2; 98% 25.4 vs 17.4; 99% never vs 22.6. The CNN stops at 98.4-98.9%.
+  Added: the CNN-ViT difference on both label types at 50, 90, 95, 97, 98 and 99% (phase2/analyze_confirm_f2_sensitivity.py), with the
+  same bounds as F2 (K=2) at each criterion and no correction across criteria. It is descriptive and is reported whatever the outcome.
+  Wording: if the F2 claim is met, it is stated as a reversal at the 99% criterion. It is called a crossover if the CNN is first at 90% on
+  arbitrary labels (upper bound < 0), and a reversal without that qualification only if ViT is also first at 95% (lower bound > 0) and the
+  CNN is not first at 90%. No hypothesis, threshold, arm, run or learning rate changes, and phase2/analyze_confirm.py is unchanged.
