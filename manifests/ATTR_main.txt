@@ -1,0 +1,75 @@
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 1 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 2 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 3 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 4 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 5 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 1 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 2 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 3 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 4 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 5 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 1 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 2 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 3 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 4 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 5 --tag _A1
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 1 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 2 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 3 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 4 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 5 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-4 --seed 1 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-4 --seed 2 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-4 --seed 3 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-4 --seed 4 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-4 --seed 5 --tag _A2_lr3e-4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch swin --abs_pos --lr 3e-5 --seed 1 --tag _A2_lr3e-5
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch swin --abs_pos --lr 3e-5 --seed 2 --tag _A2_lr3e-5
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch swin --abs_pos --lr 3e-5 --seed 3 --tag _A2_lr3e-5
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch swin --abs_pos --lr 3e-5 --seed 4 --tag _A2_lr3e-5
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch swin --abs_pos --lr 3e-5 --seed 5 --tag _A2_lr3e-5
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 1 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 2 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 3 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 4 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch cnn --seed 5 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 1 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 2 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 3 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 4 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch vit --seed 5 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 1 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 2 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 3 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 4 --tag _A3
+--task compositional --label_mode hash10 --dataset_seed 0 --epochs 100 --patience 20 --arch swin --seed 5 --tag _A3
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch vit --seed 1 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch vit --seed 2 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch vit --seed 3 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch vit --seed 4 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch vit --seed 5 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch swin --seed 1 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch swin --seed 2 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch swin --seed 3 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch swin --seed 4 --tag _A4
+--task compositional_v1 --label_mode hash10 --dataset_seed 0 --epochs 300 --patience 0 --arch swin --seed 5 --tag _A4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 450 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 1 --tag _S_ep450
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 450 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 2 --tag _S_ep450
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 450 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 3 --tag _S_ep450
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 450 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 4 --tag _S_ep450
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 450 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 5 --tag _S_ep450
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 1 --tag _S_do0 --model_json cnn_do0
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 2 --tag _S_do0 --model_json cnn_do0
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 3 --tag _S_do0 --model_json cnn_do0
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 4 --tag _S_do0 --model_json cnn_do0
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-4 --seed 5 --tag _S_do0 --model_json cnn_do0
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-4 --seed 1 --tag _S_lr1e-4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-4 --seed 2 --tag _S_lr1e-4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-4 --seed 3 --tag _S_lr1e-4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-4 --seed 4 --tag _S_lr1e-4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-4 --seed 5 --tag _S_lr1e-4
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-3 --seed 1 --tag _S_lr1e-3
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-3 --seed 2 --tag _S_lr1e-3
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-3 --seed 3 --tag _S_lr1e-3
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-3 --seed 4 --tag _S_lr1e-3
+--task compositional --label_mode lut10 --dataset_seed 0 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 1e-3 --seed 5 --tag _S_lr1e-3
