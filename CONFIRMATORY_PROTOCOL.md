@@ -59,3 +59,17 @@ One epoch says nothing about the 150-epoch outcome. No threshold, arm or setting
 ## Amendments
 - 2026-12-23, before any K2 run: `models/convnext.py`, omitted by mistake from the `confirmatory-protocol` tag, was added. The runs already
   used this file. No hypothesis, threshold, arm or setting changed.
+- 2026-12-23, first extension of the learning-rate check, before any K2 run: Swin (1e-4), ConvNeXt, conv-stem ViT and CNN (1e-3 each)
+  selected the highest rate tested. One higher rate was added for each: Swin 3e-4; ConvNeXt, conv-stem ViT and CNN 3e-3. The selection
+  rule did not change. ConvNeXt and CNN became interior. Swin (3e-4) and conv-stem ViT (3e-3) again selected the highest rate.
+- 2026-12-30, second and final extension, fixed before its two runs started and before any K2 run: Swin 1e-3 and conv-stem ViT 1e-2.
+  Two rules are added:
+  (a) Ties. Rates that tie exactly on both criteria go to the lower rate. If every tested rate of an architecture ties, its published rate
+      is kept. The original code broke exact ties by the text order of the rate, which the protocol did not state. This affected only
+      ResNet, whose three rates all tie (epoch 2, 100%). Its rate stays 1e-3, but that choice carries no information.
+  (b) Stopping. There is no further extension. If a selected rate is still the highest tested, it is used in K2 and reported as such.
+      This replaces "Grid-edge choices stop the batch" for this last round.
+  Reason: most selected runs reach 99% inside the 10-epoch linear warmup, where a higher peak rate also means a faster ramp. The
+  criterion therefore favours high rates until training fails, and repeated extension would mostly search for that limit.
+  Limitation: the selected rates are fast on seen combinations. They were not tuned for held-out combinations, and the paper must say so.
+  All selections used seen-validation accuracy only. No hypothesis, threshold, arm, seed or stimulus draw changed.
