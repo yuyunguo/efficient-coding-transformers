@@ -1,0 +1,6 @@
+swin: lr 3e-4 ep99=7 best_seen_val=100.00  ** GRID EDGE: extend before K2 **
+convnext: lr 1e-3 ep99=13 best_seen_val=100.00
+convstem: lr 3e-3 ep99=3 best_seen_val=100.00  ** GRID EDGE: extend before K2 **
+vit: lr 3e-4 ep99=9 best_seen_val=100.00
+cnn: lr 1e-3 ep99=5 best_seen_val=100.00
+resnet: lr 1e-3 ep99=2 best_seen_val=100.00
