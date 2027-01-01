@@ -1,0 +1,6 @@
+--task compositional_g2 --label_mode factored --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --lr 3e-3 --seed 42 --tag _G2LR_lr3e-3 --holdout pair
+--task compositional_g2 --label_mode hash10 --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --model_json vit_convstem_gn --lr 3e-5 --seed 42 --tag _G2LR_convstemgn_lr3e-5
+--task compositional_g2 --label_mode factored --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch vit --model_json vit_convstem_gn --lr 3e-3 --seed 42 --tag _G2LR_convstemgn_lr3e-3 --holdout pair
+--task compositional_g2 --label_mode hash10 --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-3 --seed 42 --tag _G2LR_lr3e-3
+--task compositional_g2 --label_mode lut10g0 --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-3 --seed 42 --tag _G2LR_lr3e-3
+--task compositional_g2 --label_mode factored --dataset_seed 200 --epochs 150 --patience 0 --opt adamw --wd 0.05 --sched cosine --warmup 10 --clip 1.0 --arch cnn --lr 3e-5 --seed 42 --tag _G2LR_lr3e-5 --holdout pair

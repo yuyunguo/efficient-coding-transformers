@@ -1,0 +1,14 @@
+{
+ "task": "compositional_g2",
+ "rates": {
+  "vit/hash10": "3e-4",
+  "vit/lut": "3e-4",
+  "vit/factored": "1e-3",
+  "convstem/hash10": "1e-4",
+  "convstem/lut": "3e-4",
+  "convstem/factored": "3e-3",
+  "cnn/hash10": "3e-3",
+  "cnn/lut": "1e-3",
+  "cnn/factored": "1e-4"
+ }
+}
