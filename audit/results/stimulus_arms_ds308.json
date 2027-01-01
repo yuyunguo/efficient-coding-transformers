@@ -1,0 +1,265 @@
+{
+ "draw": 308,
+ "sizes": {
+  "train": 40000,
+  "val": 10000,
+  "test": 10000
+ },
+ "shared_outlines": 10,
+ "stim_initial": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.373075,
+   "swapped": 0.0,
+   "ceiling": 81.34625
+  },
+  "balance_z": [
+   -1.43,
+   0.44,
+   -0.99,
+   0.05
+  ],
+  "label_counts": [
+   4025,
+   3983,
+   4120,
+   4117,
+   4108,
+   4055,
+   3901,
+   3945,
+   3879,
+   3867
+  ],
+  "val": {
+   "two_readings": 0.3637,
+   "swapped": 0.0,
+   "ceiling": 81.815
+  },
+  "test": {
+   "two_readings": 0.3671,
+   "swapped": 0.0,
+   "ceiling": 81.645
+  }
+ },
+ "stim_clear": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "balance_z": [
+   -1.36,
+   0.28,
+   -0.97,
+   -0.39
+  ],
+  "label_counts": [
+   4011,
+   3985,
+   4111,
+   4124,
+   4103,
+   4007,
+   3907,
+   3969,
+   3934,
+   3849
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  }
+ },
+ "stim_bright": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "balance_z": [
+   -1.36,
+   0.28,
+   -0.97,
+   -0.39
+  ],
+  "label_counts": [
+   4011,
+   3985,
+   4111,
+   4124,
+   4103,
+   4007,
+   3907,
+   3969,
+   3934,
+   3849
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  }
+ },
+ "stim_repaired": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "balance_z": [
+   1.67,
+   0.81,
+   -0.67,
+   1.53
+  ],
+  "label_counts": [
+   4017,
+   4055,
+   4001,
+   4096,
+   4206,
+   4074,
+   3938,
+   3926,
+   3858,
+   3829
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  }
+ },
+ "stim_nobright": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "balance_z": [
+   1.85,
+   0.45,
+   -0.58,
+   1.18
+  ],
+  "label_counts": [
+   4022,
+   4041,
+   4001,
+   4103,
+   4204,
+   4062,
+   3956,
+   3899,
+   3865,
+   3847
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.0,
+   "ceiling": 100.0
+  }
+ },
+ "stim_repaired_conflict": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  },
+  "balance_z": [
+   1.67,
+   0.81,
+   -0.67,
+   1.53
+  ],
+  "label_counts": [
+   4045,
+   3988,
+   4026,
+   4106,
+   4239,
+   4022,
+   3932,
+   3868,
+   3962,
+   3812
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  }
+ },
+ "stim_clear_conflict": {
+  "pictures_shared_between_splits": 0,
+  "train": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  },
+  "balance_z": [
+   -1.36,
+   0.28,
+   -0.97,
+   -0.39
+  ],
+  "label_counts": [
+   3996,
+   3963,
+   4162,
+   4105,
+   4063,
+   4014,
+   3908,
+   3948,
+   3927,
+   3914
+  ],
+  "val": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  },
+  "test": {
+   "two_readings": 0.0,
+   "swapped": 0.1837,
+   "ceiling": 81.63
+  }
+ },
+ "shared_scenes_train": {
+  "stim_initial|stim_clear": 0.6228,
+  "stim_repaired|stim_nobright": 0.840775
+ }
+}
